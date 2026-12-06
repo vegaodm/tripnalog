@@ -1,639 +1,160 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy - Loop Habits</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tripna Log — Privacy Policy</title>
 <style>
-  :root {
-    --bg: #f6f7f9;
-    --card: #ffffff;
-    --text: #1c1c1e;
-    --muted: #6b6e76;
-    --accent: #1e88e5;
-    --border: #e3e5ea;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0b0c0e;
-      --card: #1c1c1f;
-      --text: #f2f2f4;
-      --muted: #a0a3ab;
-      --accent: #64b5f6;
-      --border: #33353b;
-    }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.7;
-  }
-  .container {
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 48px 24px 80px;
-  }
-  header { margin-bottom: 40px; }
-  .logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 18px;
-    font-weight: 700;
-    color: var(--accent);
-    margin-bottom: 16px;
-  }
-  section {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 24px;
-    margin-bottom: 16px;
-  }
-  h1 { font-size: 34px; margin: 0 0 8px; letter-spacing: -0.02em; }
-  .updated {
-    color: var(--muted);
-    font-size: 14px;
-    margin: 0 0 24px;
-  }
-  h2 { font-size: 18px; margin: 0 0 12px; }
-  p { margin: 8px 0; }
-  ul { margin: 8px 0; padding-left: 20px; }
-  li { margin: 4px 0; }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .note {
-    background: var(--bg);
-    border: 1px dashed var(--border);
-    border-radius: 8px;
-    padding: 12px 14px;
-    font-size: 14px;
-  }
-  footer {
-    margin-top: 32px;
-    text-align: center;
-    color: var(--muted);
-    font-size: 13px;
-  }
-  .lang-switch {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px 14px;
-    margin-top: 16px;
-    font-size: 13px;
-  }
-  .lang-switch button {
-    background: none;
-    border: none;
-    padding: 0;
-    font: inherit;
-    cursor: pointer;
-    color: var(--muted);
-  }
-  .lang-switch button:hover { text-decoration: underline; }
-  .lang-switch button.active { color: var(--accent); font-weight: 600; }
-  .lang-page { display: none; }
-  .lang-page[data-lang="en"] { display: block; }
-  html.js .lang-page.is-active { display: block; }
-  html.js .lang-page:not(.is-active) { display: none; }
+:root{--accent:#2f5bff;--ink:#111827;--muted:#6b7280;--bg:#f7f8fb;--card:#fff;--line:#e5e7eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+header{background:linear-gradient(135deg,#1f2937,#111827);color:#fff;padding:36px 20px}
+main,header .inner{max-width:880px;margin:auto}header h1{margin:0 0 6px;font-size:30px}header p{margin:0;color:#d1d5db}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}nav button{border:1px solid var(--line);background:#fff;color:var(--ink);padding:8px 14px;border-radius:999px;cursor:pointer;font-weight:600}nav button.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin:16px auto;max-width:880px;box-shadow:0 4px 18px rgba(17,24,39,.04)}
+h2{margin-top:0;font-size:21px}h3{margin:22px 0 6px;font-size:17px}p,li{color:#374151}ul{padding-left:20px}code{background:#f3f4f6;padding:2px 5px;border-radius:5px}a{color:var(--accent)}
+.lang{display:none}.lang.active{display:block}.meta{color:var(--muted);font-size:14px}.footer{max-width:880px;margin:24px auto;padding:0 20px 40px;color:var(--muted);font-size:14px}
 </style>
 </head>
 <body>
-<div class="container">
+<header><div class="inner"><h1>Tripna Log</h1><p>Privacy Policy / Datenschutzerklärung / Politique de confidentialité / 隐私政策</p></div></header>
+<main>
+<nav aria-label="Language">
+<button class="active" data-lang="en">English</button>
+<button data-lang="de">Deutsch</button>
+<button data-lang="fr">Français</button>
+</nav>
 
-  <header>
-    <div class="logo">✔ Loop Habits</div>
-    <nav class="lang-switch" aria-label="Language">
-      <button type="button" data-lang="en" class="active" aria-pressed="true">English</button>
-      <button type="button" data-lang="es" aria-pressed="false">Español</button>
-      <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
-      <button type="button" data-lang="zh-Hans" aria-pressed="false">简体中文</button>
-      <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
-      <button type="button" data-lang="de" aria-pressed="false">Deutsch</button>
-      <button type="button" data-lang="fr" aria-pressed="false">Français</button>
-    </nav>
-  </header>
+<section class="lang active card" data-lang="en">
+<h2>Privacy Policy</h2>
+<p class="meta">Effective date: 6 December 2026</p>
+<p>Tripna Log is a local-first fleet and expense logging app for iOS and macOS. This policy explains what data the app stores, how it is protected, and when data leaves your device.</p>
 
-  <div class="lang-page" data-lang="en">
-    <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: November 26, 2026</p>
-    <section>
-    <h2>1. Overview</h2>
-    <p>This Privacy Policy explains how Loop Habits ("we", "our", "the app") collects, uses, and protects information when you use the app. Loop Habits is a habit-tracking app that helps you build and maintain daily routines by logging activities, setting reminders, and reviewing statistics.</p>
-    <p><strong>The short version: Loop Habits is a fully offline, privacy-first app. We do not collect, store, or share any of your personal data. All of your habit data stays on your device.</strong></p>
-  </section>
-    <section>
-    <h2>2. Information We Collect</h2>
-    <p>Loop Habits collects <strong>no personal data</strong>. Specifically:</p>
-    <ul>
-      <li><strong>No account system</strong> — we do not require you to sign up, log in, or provide an email address.</li>
-      <li><strong>No tracking or analytics</strong> — we do not use analytics SDKs, tracking pixels, or advertising identifiers.</li>
-      <li><strong>No crash reporting</strong> — we do not collect crash logs or diagnostic telemetry.</li>
-      <li><strong>No third-party services</strong> — the app communicates with no backend servers and has no network dependency.</li>
-    </ul>
-  </section>
-    <section>
-    <h2>3. Your Habit Data</h2>
-    <h4>3.1 Local storage</h4>
-    <p>All data you create — habits, check-in entries, notes, durations, and reminders — is stored <strong>exclusively on your device</strong> in a local SQLite database inside the app's sandbox (<code>Application Support/HabitsLog</code>). Nothing is transmitted to us or to any remote server. App preferences such as your chosen language, text size and home screen layout are also stored locally on your device. The database is stored with iOS file protection, so while the device is locked a copy that the app does not already have open cannot be read.</p>
-    <h4>3.2 Import &amp; export</h4>
-    <p>Loop Habits offers manual backup and restore using <code>.sqlite</code> files. Export writes a copy of your database to a file you choose; import lets you replace your local data with a backup. These operations are performed by you through iOS' document picker, and any file you share is under your control. We cannot access or recover your backup files. Separately from that, the app keeps an automatic copy of the database inside its own storage on your device — the three most recent weekly copies — so a forgotten export is not a lost journal. Those copies never leave your device and we cannot access them.</p>
-    <h4>3.3 Deletion</h4>
-    <p>You can delete individual entries, habits, or the entire app from your device at any time. When you delete a habit, it is moved to a temporary <strong>Deleted</strong> section in the app, where you can restore it or permanently remove it. Habits are only erased from your device when you run a permanent delete, when you delete the app, or when you overwrite your data by importing a backup. Because we hold no copy of your data, deletion is immediate and irreversible.</p>
-    <h4>3.4 Home &amp; Lock Screen Widgets</h4>
-    <p>If you add a Loop Habits widget, the app writes a small summary of your data (group and project names, task counts, and today's completion numbers) into a private container on your device that is shared only between the app and its own widget extension (an "App Group"). This summary never leaves your device, is never sent to us or any third party, and contains no personal identifiers. It is refreshed when your data changes and removed when you delete the app.</p>
-  </section>
-    <section>
-    <h2>4. Notifications and Device Permissions</h2>
-    <ul>
-      <li><strong>Notifications</strong> — with your permission, Loop Habits schedules local reminders to help you build habits. Notifications are generated on your device and are never sent to any server. You can manage or disable them at any time in the app or in iOS Settings.</li>
-      <li><strong>Files</strong> — when you import or export a backup, iOS presents a document picker so you can choose the file. We do not scan or access other files on your device.</li>
-    </ul>
-  </section>
-    <section>
-    <h2>5. Purchases</h2>
-    <p>Loop Habits offers an optional one-time purchase ("Loop Habits Member", US$4.99) that unlocks unlimited active habits and importing backups that contain more than 8 active habits. Every app language is free for all users, Member or not. It is a single non-consumable purchase: it does not renew, there is no subscription to cancel, and it does not expire. In-app purchases are processed entirely by <strong>Apple</strong> through the App Store, subject to Apple's privacy and payment policies. Loop Habits never receives or stores your payment card details, billing information, or any purchase transaction data, and your chosen language stays on your device.</p>
-    <ul>
-      <li>Payment is charged to your App Store account once, at confirmation of purchase.</li>
-      <li>The purchase does not renew and there is no subscription to cancel.</li>
-      <li>The purchase is tied to your Apple Account. On a new device, sign in with the same account and use Restore Purchases.</li>
-      <li>If the purchase is refunded or revoked, the free limit of 8 active habits applies again. The Loop Habits Member screen explains this and can restore the purchase in one step. Your language choice is never reset.</li>
-      <li>Terms of Use (EULA): <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></li>
-    </ul>
-  </section>
-    <section>
-    <h2>6. Children's Privacy</h2>
-    <p>Loop Habits is suitable for general audiences. Because the app does not collect any personal information, no special provisions are required for children under the applicable data protection regulations.</p>
-  </section>
-    <section>
-    <h2>7. Security</h2>
-    <p>Your data is protected by iOS' built-in app sandbox and device security (e.g., passcode, Face ID, Touch ID). Since all data remains on-device, there is no data in transit or at rest on external servers to secure.</p>
-  </section>
-    <section>
-    <h2>8. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. When we do, we will revise the "Last updated" date at the top of this page. Material changes will be reflected in the app.</p>
-  </section>
-    <section>
-    <h2>9. Contact Us</h2>
-    <p>If you have questions about this Privacy Policy or your data, please contact us at:</p>
-    <p class="note">Support page: <a href="./support.html">Loop Habits Support</a><br>
-    Email: <span class="contact-email">vegaodm@outlook.com</span></p>
-  </section>
-    <footer>
-    <p>Loop Habits · Privacy-first habit tracking · © 2026</p>
-  </footer>
-  </div>
-  <div class="lang-page" data-lang="es">
-    <h1>Política de Privacidad</h1>
-    <p class="updated">Última actualización: 26 de noviembre de 2026</p>
-    <section>
-    <h2>1. Descripción general</h2>
-    <p>Esta Política de Privacidad explica cómo Loop Habits ("nosotros", "nuestra", "la aplicación") recopila, utiliza y protege la información cuando usted utiliza la aplicación. Loop Habits es una aplicación de seguimiento de hábitos que le ayuda a crear y mantener rutinas diarias mediante el registro de actividades, la configuración de recordatorios y la revisión de estadísticas.</p>
-    <p><strong>La versión breve: Loop Habits es una aplicación totalmente offline y con la privacidad como prioridad. No recopilamos, almacenamos ni compartimos ninguno de sus datos personales. Todos sus datos de hábitos permanecen en su dispositivo.</strong></p>
-  </section>
-    <section>
-    <h2>2. Información que recopilamos</h2>
-    <p>Loop Habits <strong>no recopila datos personales</strong>. En concreto:</p>
-    <ul>
-      <li><strong>Sin sistema de cuentas</strong> — no le pedimos que se registre, inicie sesión ni proporcione una dirección de correo electrónico.</li>
-      <li><strong>Sin seguimiento ni analíticas</strong> — no utilizamos SDK de analíticas, píxeles de seguimiento ni identificadores publicitarios.</li>
-      <li><strong>Sin informes de fallos</strong> — no recopilamos registros de errores ni telemetría de diagnóstico.</li>
-      <li><strong>Sin servicios de terceros</strong> — la aplicación no se comunica con ningún servidor backend y no depende de la red.</li>
-    </ul>
-  </section>
-    <section>
-    <h2>3. Sus datos de hábitos</h2>
-    <h4>3.1 Almacenamiento local</h4>
-    <p>Todos los datos que usted crea — hábitos, registros de asistencia, notas, duraciones y recordatorios — se almacenan <strong>exclusivamente en su dispositivo</strong> en una base de datos SQLite local dentro del sandbox de la aplicación (<code>Application Support/HabitsLog</code>). No se transmite nada a nosotros ni a ningún servidor remoto. Las preferencias de la aplicación, como el idioma elegido, el tamaño del texto y la disposición de la pantalla de inicio, también se guardan localmente en su dispositivo. La base de datos usa la protección de archivos de iOS: mientras el dispositivo está bloqueado, una copia que la aplicación no tenga ya abierta no se puede leer.</p>
-    <h4>3.2 Importación y exportación</h4>
-    <p>Loop Habits ofrece una copia de seguridad y restauración manual mediante archivos <code>.sqlite</code>. La exportación escribe una copia de su base de datos en un archivo que usted elige; la importación le permite reemplazar sus datos locales con una copia de seguridad. Estas operaciones las realiza usted mediante el selector de documentos de iOS, y cualquier archivo que comparta está bajo su control. No podemos acceder ni recuperar sus archivos de copia de seguridad. Aparte de eso, la app guarda una copia automática de la base de datos dentro de su propio almacenamiento en su dispositivo —las tres copias semanales más recientes— para que olvidar exportar no signifique perder el diario. Esas copias nunca salen de su dispositivo y no podemos acceder a ellas.</p>
-    <h4>3.3 Eliminación</h4>
-    <p>Puede eliminar entradas individuales, hábitos o la aplicación por completo de su dispositivo en cualquier momento. Cuando elimina un hábito, este se mueve a una sección temporal <strong>Eliminados</strong> en la aplicación, donde puede restaurarlo o eliminarlo de forma permanente. Los hábitos solo se borran de su dispositivo cuando ejecuta una eliminación permanente, cuando elimina la aplicación o cuando sobrescribe sus datos al importar una copia de seguridad. Dado que no conservamos ninguna copia de sus datos, la eliminación es inmediata e irreversible.</p>
-    <h4>3.4 Widgets de pantalla de inicio y de bloqueo</h4>
-    <p>Si añade un widget de Loop Habits, la aplicación escribe un pequeño resumen de sus datos (nombres de grupos y proyectos, número de tareas y las cifras de finalización de hoy) en un contenedor privado de su dispositivo que solo comparten la aplicación y su propia extensión de widget (un "App Group"). Este resumen nunca sale de su dispositivo, nunca se nos envía a nosotros ni a terceros y no contiene identificadores personales. Se actualiza cuando cambian sus datos y se elimina cuando desinstala la aplicación.</p>
-  </section>
-    <section>
-    <h2>4. Notificaciones y permisos del dispositivo</h2>
-    <ul>
-      <li><strong>Notificaciones</strong> — con su permiso, Loop Habits programa recordatorios locales para ayudarle a crear hábitos. Las notificaciones se generan en su dispositivo y nunca se envían a ningún servidor. Puede gestionarlas o desactivarlas en cualquier momento en la aplicación o en los Ajustes de iOS.</li>
-      <li><strong>Archivos</strong> — cuando importa o exporta una copia de seguridad, iOS presenta un selector de documentos para que pueda elegir el archivo. No exploramos ni accedemos a otros archivos de su dispositivo.</li>
-    </ul>
-  </section>
-    <section>
-    <h2>5. Compras</h2>
-    <p>Loop Habits ofrece una compra única opcional ("Loop Habits Member", 4,99 US$) que desbloquea hábitos activos ilimitados y la importación de copias de seguridad que contengan más de 8 hábitos activos. Todos los idiomas de la aplicación son gratuitos para todos los usuarios, sean miembros o no. Es una compra única no consumible: no se renueva, no hay ninguna suscripción que cancelar y no caduca. Las compras dentro de la aplicación son procesadas íntegramente por <strong>Apple</strong> a través del App Store, sujetas a las políticas de privacidad y pago de Apple. Loop Habits nunca recibe ni almacena los datos de su tarjeta de pago, la información de facturación ni ningún dato de transacción de compra, y el idioma que elija permanece en su dispositivo.</p>
-    <ul>
-      <li>El cargo se realiza una sola vez en su cuenta de App Store, al confirmar la compra.</li>
-      <li>La compra no se renueva y no hay ninguna suscripción que cancelar.</li>
-      <li>La compra está vinculada a su cuenta de Apple. En un dispositivo nuevo, inicie sesión con la misma cuenta y use Restaurar compras.</li>
-      <li>Si la compra se reembolsa o se revoca, se aplica de nuevo el límite gratuito de 8 hábitos activos. La pantalla Miembro de Loop Habits lo explica y puede restaurar la compra en un solo paso. El idioma que elija nunca se restablece.</li>
-      <li>Términos de Uso (EULA): <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></li>
-    </ul>
-  </section>
-    <section>
-    <h2>6. Privacidad de los niños</h2>
-    <p>Loop Habits es adecuada para un público general. Dado que la aplicación no recopila ninguna información personal, no se requieren disposiciones especiales para los menores en virtud de la normativa aplicable de protección de datos.</p>
-  </section>
-    <section>
-    <h2>7. Seguridad</h2>
-    <p>Sus datos están protegidos por el sandbox de la aplicación integrado en iOS y la seguridad del dispositivo (por ejemplo, código de acceso, Face ID, Touch ID). Dado que todos los datos permanecen en el dispositivo, no existen datos en tránsito ni en reposo en servidores externos que deban protegerse.</p>
-  </section>
-    <section>
-    <h2>8. Cambios en esta política</h2>
-    <p>Podemos actualizar esta Política de Privacidad de vez en cuando. Cuando lo hagamos, revisaremos la fecha de "Última actualización" en la parte superior de esta página. Los cambios sustanciales se reflejarán en la aplicación.</p>
-  </section>
-    <section>
-    <h2>9. Contáctenos</h2>
-    <p>Si tiene preguntas sobre esta Política de Privacidad o sus datos, póngase en contacto con nosotros en:</p>
-    <p class="note">Página de soporte: <a href="./support.html">Soporte de Loop Habits</a><br>
-    Correo electrónico: <span class="contact-email">vegaodm@outlook.com</span></p>
-  </section>
-    <footer>
-    <p>Loop Habits · Seguimiento de hábitos con la privacidad como prioridad · © 2026</p>
-  </footer>
-  </div>
-  <div class="lang-page" data-lang="ja">
-    <h1>プライバシーポリシー</h1>
-    <p class="updated">最終更新日: 2026年11月26日</p>
-    <section>
-    <h2>1. 概要</h2>
-    <p>本プライバシーポリシーは、Loop Habits(以下「当方」「当アプリ」)が、お客様が本アプリをご利用になる際に情報をどのように収集・利用・保護するかを説明するものです。Loop Habitsは、活動の記録、リマインダーの設定、統計の確認を通じて、日常の習慣の構築と維持を支援する習慣トラッキングアプリです。</p>
-    <p><strong>要約:Loop Habitsは完全オフライン・プライバシー優先のアプリです。当方はお客様の個人データを一切収集・保存・共有しません。お客様の習慣データはすべてお使いのデバイス内に保存されます。</strong></p>
-  </section>
-    <section>
-    <h2>2. 収集する情報</h2>
-    <p>Loop Habitsは<strong>個人データを一切収集しません</strong>。具体的には以下のとおりです。</p>
-    <ul>
-      <li><strong>アカウント制度なし</strong> — 登録・ログイン・メールアドレスの提供は一切必要ありません。</li>
-      <li><strong>トラッキング・分析なし</strong> — 分析SDK、トラッキングピクセル、広告識別子は使用しません。</li>
-      <li><strong>クラッシュレポートなし</strong> — クラッシュログや診断テレメトリは収集しません。</li>
-      <li><strong>サードパーティサービスなし</strong> — 本アプリはバックエンドサーバーと通信せず、ネットワークに依存しません。</li>
-    </ul>
-  </section>
-    <section>
-    <h2>3. お客様の習慣データ</h2>
-    <h4>3.1 ローカル保存</h4>
-    <p>お客様が作成するすべてのデータ(習慣、チェックイン記録、メモ、所要時間、リマインダー)は、<strong>お客様のデバイス上のみ</strong>で、アプリのサンドボックス内のローカルSQLiteデータベース(<code>Application Support/HabitsLog</code>)に保存されます。当方またはどのリモートサーバーへも送信されることはありません。選択した言語、文字サイズ、ホーム画面のレイアウトなどのアプリ設定も、お使いのデバイスにのみ保存されます。データベースは iOS のファイル保護で保存され、デバイスがロックされている間は、アプリが既に開いていない複製を読み出すことはできません。</p>
-    <h4>3.2 インポートとエクスポート</h4>
-    <p>Loop Habitsでは、<code>.sqlite</code>ファイルを使用した手動のバックアップと復元が可能です。エクスポートでは、お客様が選択したファイルにデータベースのコピーが書き出されます。インポートでは、バックアップによってローカルデータを置き換えることができます。これらの操作はiOSのドキュメントピッカーを通じてお客様自身が実行し、共有するファイルもお客様の管理下にあります。当方はお客様のバックアップファイルにアクセスしたり、復元したりすることはできません。 これとは別に、アプリは端末内の自身の保存領域にデータベースのコピーを自動で保持します(直近 3 回分の週次コピー)。書き出しを忘れても記録が失われないようにするためです。これらのコピーが端末の外に出ることはなく、当方がアクセスすることもできません。</p>
-    <h4>3.3 削除</h4>
-    <p>お客様は、個別の記録、習慣、またはアプリ全体を、いつでもデバイスから削除できます。習慣を削除すると、アプリ内の一時的な<strong>削除済み</strong>セクションに移動され、そこから復元または完全に削除することができます。習慣がデバイスから完全に消去されるのは、完全削除を実行した場合、アプリを削除した場合、またはバックアップをインポートしてデータを上書きした場合のみです。当方はお客様のデータのコピーを保持していないため、削除は即座に実行され、取り消すことはできません。</p>
-    <h4>3.4 ホーム画面とロック画面のウィジェット</h4>
-    <p>Loop Habits のウィジェットを追加すると、アプリはお客様のデータの小さな要約(グループ名・プロジェクト名、タスク数、本日の完了数)を、アプリとそのウィジェット拡張機能だけが共有するデバイス上の非公開コンテナ(「App Group」)に書き込みます。この要約がデバイスの外に出ることはなく、当方や第三者に送信されることもなく、個人を特定する情報も含みません。データの変更時に更新され、アプリを削除すると消去されます。</p>
-  </section>
-    <section>
-    <h2>4. 通知とデバイスの権限</h2>
-    <ul>
-      <li><strong>通知</strong> — お客様の許可のもと、Loop Habitsは習慣の構築を支援するためにローカルのリマインダーをスケジュールします。通知はお客様のデバイス上で生成され、サーバーへ送信されることはありません。通知はいつでもアプリ内またはiOSの設定から管理・無効化できます。</li>
-      <li><strong>ファイル</strong> — バックアップのインポートまたはエクスポート時に、iOSがドキュメントピッカーを表示し、ファイルを選択できます。当方はお客様のデバイス上の他のファイルをスキャンしたりアクセスしたりしません。</li>
-    </ul>
-  </section>
-    <section>
-    <h2>5. 購入</h2>
-    <p>Loop Habitsでは、任意の買い切りの購入「Loop Habits Member」(4.99米ドル)を提供しており、アクティブな習慣の数無制限、アクティブな習慣が8件を超えるバックアップのインポートが可能になります。アプリの全言語は、メンバーかどうかに関わらず誰でも無料で利用できます。買い切りの非消耗型購入であり、自動更新も、解約するサブスクリプションも、期限もありません。アプリ内購入は<strong>Apple</strong>がApp Storeを通じて完全に処理し、Appleのプライバシーポリシーおよび支払いポリシーに従います。Loop Habitsがお客様の支払いカード情報、請求情報、または購入取引データを受け取ったり保存したりすることはなく、お客様が選択した言語はデバイス上に留まります。</p>
-    <ul>
-      <li>お支払いは購入の確認時に一度だけ App Store アカウントに請求されます。</li>
-      <li>購入は自動更新されず、解約するサブスクリプションもありません。</li>
-      <li>購入は Apple Account に紐づきます。新しいデバイスでは同じアカウントでサインインし、「購入を復元」を使用してください。</li>
-      <li>返金または取り消しが行われた場合、無料版の上限である有効な習慣 8 個が再び適用されます。「Loop Habitsメンバー」画面でその旨が表示され、購入を 1 ステップで復元できます。選択した言語がリセットされることはありません。</li>
-      <li>利用規約(EULA): <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></li>
-    </ul>
-  </section>
-    <section>
-    <h2>6. 児童のプライバシー</h2>
-    <p>Loop Habitsは一般向けに適したアプリです。本アプリは一切の個人情報を収集しないため、適用されるデータ保護法令に基づく児童に関する特別な規定は必要ありません。</p>
-  </section>
-    <section>
-    <h2>7. セキュリティ</h2>
-    <p>お客様のデータは、iOSに組み込まれたアプリサンドボックスおよびデバイスのセキュリティ(例:パスコード、Face ID、Touch ID)によって保護されています。すべてのデータがデバイス上に留まるため、外部サーバー上で保護すべき送信中・保存中のデータは存在しません。</p>
-  </section>
-    <section>
-    <h2>8. 本ポリシーの変更</h2>
-    <p>当方は本プライバシーポリシーを随時更新することがあります。その際は、本ページ上部の「最終更新日」を改訂します。重要な変更はアプリ内で告知されます。</p>
-  </section>
-    <section>
-    <h2>9. お問い合わせ</h2>
-    <p>本プライバシーポリシーまたはお客様のデータについてご質問がある場合は、以下のまでご連絡ください。</p>
-    <p class="note">サポートページ: <a href="./support.html">Loop Habits サポート</a><br>
-    メール: <span class="contact-email">vegaodm@outlook.com</span></p>
-  </section>
-    <footer>
-    <p>Loop Habits · プライバシー優先の習慣トラッキング · © 2026</p>
-  </footer>
-  </div>
-  <div class="lang-page" data-lang="zh-Hans">
-    <h1>隐私政策</h1>
-    <p class="updated">最后更新：2026 年 11 月 26 日</p>
-    <section>
-    <h2>1. 概述</h2>
-    <p>本隐私政策说明 Loop Habits（"我们"、"我们的"、"本应用"）在您使用应用时如何收集、使用和保护相关信息。Loop Habits 是一款习惯追踪应用，通过记录活动、设置提醒和查看统计，帮助您建立并坚持日常习惯。</p>
-    <p><strong>简而言之：Loop Habits 是一款完全离线、隐私优先的应用。我们不收集、不存储、也不分享您的任何个人数据。您的全部习惯数据均保留在您的设备上。</strong></p>
-  </section>
-    <section>
-    <h2>2. 我们收集的信息</h2>
-    <p>Loop Habits <strong>不收集任何个人数据</strong>。具体而言：</p>
-    <ul>
-      <li><strong>无账户体系</strong> — 我们不要求您注册、登录或提供电子邮件地址。</li>
-      <li><strong>无追踪与统计分析</strong> — 我们不使用统计分析 SDK、追踪像素或广告标识符。</li>
-      <li><strong>无崩溃报告</strong> — 我们不收集崩溃日志或诊断遥测数据。</li>
-      <li><strong>无第三方服务</strong> — 本应用不与任何后端服务器通信，也不依赖网络。</li>
-    </ul>
-  </section>
-    <section>
-    <h2>3. 您的习惯数据</h2>
-    <h4>3.1 本地存储</h4>
-    <p>您创建的全部数据 — 习惯、打卡记录、备注、时长和提醒 — 均<strong>仅存储在您的设备上</strong>的应用沙盒内本地 SQLite 数据库中（<code>Application Support/HabitsLog</code>）。任何数据都不会传输给我们或任何远程服务器。应用偏好设置（如所选语言、字体大小和主屏幕布局）同样仅保存在您的设备本地。数据库受 iOS 文件保护：设备锁定时，App 未打开的副本无法被读取。</p>
-    <h4>3.2 导入与导出</h4>
-    <p>Loop Habits 提供基于 <code>.sqlite</code> 文件的手动备份与恢复功能。导出会将数据库的副本写入您选择的文件；导入则可用备份替换您的本地数据。这些操作均由您通过 iOS 的文件选取器完成，您分享的任何文件均处于您的掌控之中。我们无法访问或恢复您的备份文件。 除此之外，App 还会在您设备上的自身存储内自动保留数据库副本（最近 3 份每周副本），以免忘记导出就等于丢失日志。这些副本不会离开您的设备，我们也无法访问。</p>
-    <h4>3.3 删除</h4>
-    <p>您可随时在设备上删除单条记录、单个习惯或整个应用的数据。删除一个习惯时，它会被移至应用内临时的<strong>已删除</strong>分区，您可在其中将其恢复或彻底移除。只有在您执行永久删除、删除应用，或通过导入备份覆盖数据时，习惯才会从您的设备上被抹除。由于我们不保留您数据的任何副本，删除是立即生效且不可撤销的。</p>
-    <h4>3.4 主屏幕与锁屏小组件</h4>
-    <p>若您添加 Loop Habits 小组件，应用会把您数据的一小段摘要（分组名、项目名、任务数量以及今日完成数）写入设备上一个私有容器，仅由本应用与其自身的组件扩展共享（即「App Group」）。该摘要不会离开您的设备，也不会发送给我们或任何第三方，且不含任何个人身份信息。它会在您的数据变化时刷新，并在您删除应用时一并移除。</p>
-  </section>
-    <section>
-    <h2>4. 通知与设备权限</h2>
-    <ul>
-      <li><strong>通知</strong> — 在您授权后，Loop Habits 会安排本地提醒以帮助您养成习惯。通知在您的设备上生成，绝不会发送至任何服务器。您可随时在应用内或 iOS 设置中管理或关闭通知。</li>
-      <li><strong>文件</strong> — 当您导入或导出备份时，iOS 会显示文件选取器以便您选择文件。我们不会扫描或访问您设备上的其他文件。</li>
-    </ul>
-  </section>
-    <section>
-    <h2>5. 购买</h2>
-    <p>Loop Habits 提供可选的一次性买断（“Loop Habits 会员”，4.99 美元），可解锁无限个进行中的习惯，以及导入包含超过 8 个进行中习惯的备份。所有应用语言对所有用户免费，无论是否为会员。它是一次性非消耗型购买：不会续订，没有需要取消的订阅，也不会过期。应用内购买完全由 <strong>Apple</strong> 通过 App Store 处理，须遵守 Apple 的隐私与支付政策。Loop Habits 从不接收或存储您的支付卡信息、账单信息或任何购买交易数据，您选择的语言也仅保留在您的设备上。</p>
-    <ul>
-      <li>费用在确认购买时一次性记入您的 App Store 账户。</li>
-      <li>该购买不会续订，也没有需要取消的订阅。</li>
-      <li>购买与您的 Apple 账户绑定。在新设备上请登录同一账户并使用“恢复购买”。</li>
-      <li>若该购买被退款或撤销，免费版 8 个进行中习惯的上限将重新适用。“Loop Habits 会员”页面会对此加以说明，并可一步恢复购买。您选择的语言不会被重置。</li>
-      <li>使用条款（EULA）：<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></li>
-    </ul>
-  </section>
-    <section>
-    <h2>6. 儿童隐私</h2>
-    <p>Loop Habits 适合广大受众使用。由于本应用不收集任何个人信息，根据适用的数据保护法规，无需为儿童制定特别条款。</p>
-  </section>
-    <section>
-    <h2>7. 安全</h2>
-    <p>您的数据受 iOS 内置的应用沙盒和设备安全机制保护（如密码、面容 ID、触控 ID）。由于所有数据均保留在设备上，因此不存在需要在外部服务器上保护的传输中数据或静态存储数据。</p>
-  </section>
-    <section>
-    <h2>8. 本政策的变更</h2>
-    <p>我们可能会不时更新本隐私政策。更新时，我们将修订页面顶部的"最后更新"日期。重大变更将在应用中予以体现。</p>
-  </section>
-    <section>
-    <h2>9. 联系我们</h2>
-    <p>如果您对本隐私政策或您的数据有任何疑问，请通过以下方式联系我们：</p>
-    <p class="note">支持页面：<a href="./support.html">Loop Habits 支持</a><br>
-    电子邮件：<span class="contact-email">vegaodm@outlook.com</span></p>
-  </section>
-    <footer>
-    <p>Loop Habits · 隐私优先的习惯追踪 · © 2026</p>
-  </footer>
-  </div>
-  <div class="lang-page" data-lang="ko">
-    <h1>개인정보 처리방침</h1>
-    <p class="updated">최종 업데이트: 2026년 11월 26일</p>
-    <section>
-    <h2>1. 개요</h2>
-    <p>이 개인정보 처리방침은 귀하가 앱을 사용할 때 Loop Habits("당사", "저희", "본 앱")이 정보를 어떻게 수집·이용·보호하는지 설명합니다. Loop Habits는 활동 기록, 알림 설정, 통계 검토를 통해 일상 습관을 형성하고 유지하도록 돕는 습관 추적 앱입니다.</p>
-    <p><strong>요약: Loop Habits는 완전히 오프라인으로 동작하는 개인정보 보호 우선 앱입니다. 당사는 귀하의 어떠한 개인정보도 수집, 저장, 공유하지 않으며, 모든 습관 데이터는 기기에만 보관됩니다.</strong></p>
-  </section>
-    <section>
-    <h2>2. 수집하는 정보</h2>
-    <p>Loop Habits는 <strong>개인정보를 수집하지 않습니다</strong>. 구체적으로:</p>
-    <ul>
-      <li><strong>계정 시스템 없음</strong> — 가입, 로그인, 이메일 주소 제공을 요구하지 않습니다.</li>
-      <li><strong>추적 및 분석 없음</strong> — 분석 SDK, 추적 픽셀, 광고 식별자를 사용하지 않습니다.</li>
-      <li><strong>크래시 보고 없음</strong> — 크래시 로그나 진단 텔레메트리를 수집하지 않습니다.</li>
-      <li><strong>서드파티 서비스 없음</strong> — 앱은 백엔드 서버와 통신하지 않으며 네트워크 의존성이 없습니다.</li>
-    </ul>
-  </section>
-    <section>
-    <h2>3. 귀하의 습관 데이터</h2>
-    <h4>3.1 로컬 저장소</h4>
-    <p>귀하가 생성하는 모든 데이터 — 습관, 체크인 기록, 메모, 소요 시간, 알림 — 는 앱의 샌드박스 내 <strong>오직 기기에만</strong> 있는 로컬 SQLite 데이터베이스(<code>Application Support/HabitsLog</code>)에 저장됩니다. 아무것도 당사나 원격 서버로 전송되지 않습니다. 선택한 언어, 글자 크기, 홈 화면 레이아웃 등 앱 설정도 사용자의 기기 안에만 저장됩니다. 데이터베이스는 iOS 파일 보호로 저장되며, 기기가 잠겨 있는 동안 앱이 이미 열어 두지 않은 사본은 읽을 수 없습니다.</p>
-    <h4>3.2 가져오기 및 내보내기</h4>
-    <p>Loop Habits는 <code>.sqlite</code> 파일을 이용한 수동 백업 및 복원을 제공합니다. 내보내기는 데이터베이스 사본을 사용자가 선택한 파일에 기록하며, 가져오기는 백업으로 로컬 데이터를 대체합니다. 이러한 작업은 사용자가 iOS 문서 선택기를 통해 직접 수행하며, 공유하는 모든 파일은 사용자의 통제하에 있습니다. 당사는 백업 파일에 접근하거나 복구할 수 없습니다. 이와 별도로, 앱은 기기 내 자체 저장 공간에 데이터베이스 사본을 자동으로 보관합니다(최근 3회의 주간 사본). 내보내기를 잊어도 기록을 잃지 않도록 하기 위해서입니다. 이 사본은 기기 밖으로 나가지 않으며 당사가 접근할 수 없습니다.</p>
-    <h4>3.3 삭제</h4>
-    <p>귀하는 개별 기록, 습관 또는 앱 전체를 언제든지 기기에서 삭제할 수 있습니다. 습관을 삭제하면 일시적인 <strong>삭제됨</strong> 섹션으로 이동하며,해당 섹션에서 복원하거나 영구적으로 제거할 수 있습니다. 습관은 영구 삭제를 실행할 때, 앱을 삭제할 때, 또는 백업을 가져와 데이터를 덮어쓸 때에만 기기에서 완전히 지워집니다. 당사는 귀하의 데이터 사본을 보유하고 있지 않으므로 삭제는 즉시 이루어지며 되돌릴 수 없습니다.</p>
-    <h4>3.4 홈 화면 및 잠금 화면 위젯</h4>
-    <p>Loop Habits 위젯을 추가하면 앱은 귀하 데이터의 작은 요약(그룹 및 프로젝트 이름, 작업 수, 오늘의 완료 수치)을 앱과 자체 위젯 확장 프로그램 간에만 공유되는 기기 내 비공개 컨테이너("App Group")에 기록합니다. 이 요약은 기기를 벗어나지 않으며, 당사나 제3자에게 전송되지 않고, 개인 식별 정보도 포함하지 않습니다. 데이터가 변경될 때 갱신되며, 앱을 삭제하면 함께 제거됩니다.</p>
-  </section>
-    <section>
-    <h2>4. 알림 및 기기 권한</h2>
-    <ul>
-      <li><strong>알림</strong> — 사용자의 권한이 있으면 Loop Habits는 습관 형성을 돕기 위해 로컬 알림을 예약합니다. 알림은 기기에서 생성되며 절대 어떤 서버로도 전송되지 않습니다. 앱 또는 iOS 설정에서 언제든지 관리하거나 비활성화할 수 있습니다.</li>
-      <li><strong>파일</strong> — 백업을 가져오거나 내보낼 때 iOS가 문서 선택자를 표시하여 파일을 선택할 수 있게 합니다. 당사는 기기의 다른 파일을 검사하거나 접근하지 않습니다.</li>
-    </ul>
-  </section>
-    <section>
-    <h2>5. 구매</h2>
-    <p>Loop Habits는 선택적 1회 구매("Loop Habits Member", 미화 4.99달러)를 제공하며, 이를 통해 활성 습관 무제한, 활성 습관이 8개를 초과하는 백업 가져오기를 사용할 수 있습니다. 모든 앱 언어는 멤버 여부와 관계없이 누구나 무료로 사용할 수 있습니다. 소모되지 않는 1회 구매로, 자동 갱신도, 취소할 구독도, 만료도 없습니다. 인앱 구매는 전적으로 <strong>Apple</strong>이 App Store를 통해 처리하며, Apple의 개인정보 보호 및 결제 정책의 적용을 받습니다. Loop Habits는 결제 카드 정보, 청구 정보 또는 어떠한 구매 거래 데이터도 수신하거나 저장하지 않으며, 선택한 언어는 기기에만 유지됩니다.</p>
-    <ul>
-      <li>결제는 구매 확정 시 App Store 계정에 한 번만 청구됩니다.</li>
-      <li>구매는 자동 갱신되지 않으며 취소할 구독도 없습니다.</li>
-      <li>구매는 Apple 계정에 연결됩니다. 새 기기에서는 같은 계정으로 로그인한 뒤 '구매 복원'을 사용하세요.</li>
-      <li>구매가 환불되거나 취소되면 무료 플랜의 활성 습관 8개 제한이 다시 적용됩니다. Loop Habits 멤버 화면에서 이를 안내하며, 구매를 한 번에 복원할 수 있습니다. 선택한 언어는 초기화되지 않습니다.</li>
-      <li>이용약관(EULA): <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></li>
-    </ul>
-  </section>
-    <section>
-    <h2>6. 아동의 개인정보 보호</h2>
-    <p>Loop Habits는 일반 대상에게 적합합니다. 앱이 어떠한 개인정보도 수집하지 않으므로, 관련 개인정보 보호 규정에 따라 아동에 대한 별도 조항이 필요하지 않습니다.</p>
-  </section>
-    <section>
-    <h2>7. 보안</h2>
-    <p>귀하의 데이터는 iOS에 내장된 앱 샌드박스 및 기기 보안(예: 비밀번호, Face ID, Touch ID)으로 보호됩니다. 모든 데이터가 기기에만 존재하므로, 외부 서버에서 전송 중이거나 저장 중인 데이터가 없습니다.</p>
-  </section>
-    <section>
-    <h2>8. 본 방침의 변경</h2>
-    <p>당사는 본 개인정보 처리방침을 수시로 업데이트할 수 있습니다. 업데이트 시 이 페이지 상단의 "Last updated" 날짜를 수정합니다. 중요한 변경 사항은 앱에 반영됩니다.</p>
-  </section>
-    <section>
-    <h2>9. 문의처</h2>
-    <p>본 개인정보 처리방침 또는 귀하의 데이터에 대해 질문이 있는 경우 아래로 연락해 주십시오:</p>
-    <p class="note">지원 페이지: <a href="./support.html">Loop Habits 지원</a><br>
-    이메일: <span class="contact-email">vegaodm@outlook.com</span></p>
-  </section>
-    <footer>
-    <p>Loop Habits · 개인정보 보호 우선 습관 추적 · © 2026</p>
-  </footer>
-  </div>
-  <div class="lang-page" data-lang="de">
-    <h1>Datenschutzerklärung</h1>
-    <p class="updated">Zuletzt aktualisiert: 26. November 2026</p>
-    <section>
-    <h2>1. Überblick</h2>
-    <p>Diese Datenschutzerklärung erläutert, wie Loop Habits ("wir", "uns", "die App") Informationen erhebt, verwendet und schützt, wenn Sie die App nutzen. Loop Habits ist eine Gewohnheits-Tracking-App, die Sie dabei unterstützt, tägliche Routinen aufzubauen und beizubehalten, indem Sie Aktivitäten protokollieren, Erinnerungen festlegen und Statistiken auswerten.</p>
-    <p><strong>Kurz gefasst: Loop Habits ist eine vollständig offline laufende App mit Datenschutz an erster Stelle. Wir erheben, speichern oder geben keine Ihrer personenbezogenen Daten weiter. Sämtliche Ihrer Gewohnheitsdaten verbleiben auf Ihrem Gerät.</strong></p>
-  </section>
-    <section>
-    <h2>2. Erhobene Informationen</h2>
-    <p>Loop Habits erhebt <strong>keine personenbezogenen Daten</strong>. Insbesondere gilt:</p>
-    <ul>
-      <li><strong>Kein Kontensystem</strong> — wir verlangen nicht, dass Sie sich registrieren, anmelden oder eine E-Mail-Adresse angeben.</li>
-      <li><strong>Kein Tracking und keine Analyse</strong> — wir verwenden keine Analyse-SDKs, Tracking-Pixel oder Werbekennungen.</li>
-      <li><strong>Kein Absturzberichtwesen</strong> — wir erfassen keine Absturzprotokolle und keine diagnostische Telemetrie.</li>
-      <li><strong>Keine Dienste Dritter</strong> — die App kommuniziert mit keinen Backend-Servern und ist nicht netzwerkabhängig.</li>
-    </ul>
-  </section>
-    <section>
-    <h2>3. Ihre Gewohnheitsdaten</h2>
-    <h4>3.1 Lokale Speicherung</h4>
-    <p>Alle von Ihnen erstellten Daten — Gewohnheiten, Check-in-Einträge, Notizen, Dauern und Erinnerungen — werden <strong>ausschließlich auf Ihrem Gerät</strong> in einer lokalen SQLite-Datenbank innerhalb des Sandboxes der App (<code>Application Support/HabitsLog</code>) gespeichert. Nichts wird an uns oder an einen entfernten Server übertragen. App-Einstellungen wie die gewählte Sprache, die Textgröße und das Layout des Home-Bildschirms werden ebenfalls nur lokal auf Ihrem Gerät gespeichert. Die Datenbank ist mit dem Dateischutz von iOS gespeichert: Bei gesperrtem Gerät ist eine Kopie, die die App nicht bereits geöffnet hat, nicht lesbar.</p>
-    <h4>3.2 Import &amp; Export</h4>
-    <p>Loop Habits bietet manuelles Sichern und Wiederherstellen mittels <code>.sqlite</code>-Dateien. Beim Export wird eine Kopie Ihrer Datenbank in eine von Ihnen gewählte Datei geschrieben; beim Import können Sie Ihre lokalen Daten durch ein Backup ersetzen. Diese Vorgänge führen Sie über den Dokumentenwähler von iOS aus, und jede Datei, die Sie teilen, liegt unter Ihrer Kontrolle. Auf Ihre Backup-Dateien können wir nicht zugreifen und sie nicht wiederherstellen. Davon unabhängig legt die App automatisch eine Kopie der Datenbank im eigenen Speicher Ihres Geräts ab – die drei jüngsten wöchentlichen Kopien –, damit ein vergessener Export kein verlorenes Journal bedeutet. Diese Kopien verlassen Ihr Gerät nicht, und wir können nicht darauf zugreifen.</p>
-    <h4>3.3 Löschung</h4>
-    <p>Sie können einzelne Einträge, Gewohnheiten oder die gesamte App jederzeit von Ihrem Gerät löschen. Wenn Sie eine Gewohnheit löschen, wird sie in einen temporären Bereich <strong>Gelöscht</strong> in der App verschoben, wo Sie sie wiederherstellen oder endgültig entfernen können. Gewohnheiten werden nur von Ihrem Gerät gelöscht, wenn Sie eine endgültige Löschung ausführen, wenn Sie die App löschen oder wenn Sie Ihre Daten durch den Import eines Backups überschreiben. Da wir keine Kopie Ihrer Daten besitzen, ist die Löschung sofortig und unwiderruflich.</p>
-    <h4>3.4 Widgets für Home- und Sperrbildschirm</h4>
-    <p>Wenn Sie ein Loop-Habits-Widget hinzufügen, schreibt die App eine kurze Zusammenfassung Ihrer Daten (Namen von Gruppen und Projekten, Aufgabenanzahl und die heutigen Erledigungswerte) in einen privaten Container auf Ihrem Gerät, den nur die App und ihre eigene Widget-Erweiterung gemeinsam nutzen (eine „App Group“). Diese Zusammenfassung verlässt Ihr Gerät nie, wird weder an uns noch an Dritte gesendet und enthält keine personenbezogenen Identifikatoren. Sie wird bei Datenänderungen aktualisiert und beim Löschen der App entfernt.</p>
-  </section>
-    <section>
-    <h2>4. Mitteilungen und Geräteberechtigungen</h2>
-    <ul>
-      <li><strong>Mitteilungen</strong> — mit Ihrer Erlaubnis plant Loop Habits lokale Erinnerungen, die Ihnen beim Aufbau von Gewohnheiten helfen. Mitteilungen werden auf Ihrem Gerät erzeugt und nie an einen Server gesendet. Sie können sie jederzeit in der App oder in den iOS-Einstellungen verwalten oder deaktivieren.</li>
-      <li><strong>Dateien</strong> — beim Import oder Export eines Backups zeigt iOS einen Dokumentenwähler an, damit Sie die Datei auswählen können. Wir durchsuchen nicht und greifen nicht auf andere Dateien auf Ihrem Gerät zu.</li>
-    </ul>
-  </section>
-    <section>
-    <h2>5. Käufe</h2>
-    <p>Loop Habits bietet einen optionalen Einmalkauf („Loop Habits Member“, 4,99 US$), der unbegrenzt viele aktive Gewohnheiten sowie den Import von Backups mit mehr als 8 aktiven Gewohnheiten freischaltet. Alle App-Sprachen sind für alle Nutzer kostenlos, ob Member oder nicht. Es ist ein einmaliger, nicht verbrauchbarer Kauf: Er verlängert sich nicht, es gibt kein Abo zu kündigen und er läuft nicht ab. Käufe innerhalb der App werden vollständig von <strong>Apple</strong> über den App Store abgewickelt und unterliegen den Datenschutz- und Zahlungsbedingungen von Apple. Loop Habits empfängt oder speichert niemals Ihre Zahlungskartendaten, Abrechnungsinformationen oder sonstige Kauftransaktionsdaten, und Ihre gewählte Sprache verbleibt auf Ihrem Gerät.</p>
-    <ul>
-      <li>Die Zahlung erfolgt einmalig über Ihr App-Store-Konto, beim Bestätigen des Kaufs.</li>
-      <li>Der Kauf verlängert sich nicht und es gibt kein Abo zu kündigen.</li>
-      <li>Der Kauf ist an deinen Apple Account gebunden. Melde dich auf einem neuen Gerät mit demselben Account an und nutze „Käufe wiederherstellen“.</li>
-      <li>Wird der Kauf erstattet oder widerrufen, gilt wieder das kostenlose Limit von 8 aktiven Gewohnheiten. Der Bildschirm „Loop Habits-Member“ erklärt dies und stellt den Kauf in einem Schritt wieder her. Ihre Sprachwahl wird nie zurückgesetzt.</li>
-      <li>Nutzungsbedingungen (EULA): <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></li>
-    </ul>
-  </section>
-    <section>
-    <h2>6. Datenschutz von Kindern</h2>
-    <p>Loop Habits ist für ein allgemeines Publikum geeignet. Da die App keine personenbezogenen Daten erhebt, sind nach den geltenden Datenschutzbestimmungen keine besonderen Regelungen für Kinder erforderlich.</p>
-  </section>
-    <section>
-    <h2>7. Sicherheit</h2>
-    <p>Ihre Daten werden durch die integrierte App-Sandbox und die Gerätesicherheit von iOS geschützt (z. B. Gerätecode, Face ID, Touch ID). Da alle Daten auf dem Gerät verbleiben, gibt es weder Daten in Transit noch Daten auf externen Servern, die gesichert werden müssten.</p>
-  </section>
-    <section>
-    <h2>8. Änderungen an dieser Erklärung</h2>
-    <p>Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Wenn wir dies tun, überarbeiten wir das Datum "Zuletzt aktualisiert" oben auf dieser Seite. Wesentliche Änderungen werden in der App dokumentiert.</p>
-  </section>
-    <section>
-    <h2>9. Kontakt</h2>
-    <p>Falls Sie Fragen zu dieser Datenschutzerklärung oder zu Ihren Daten haben, kontaktieren Sie uns bitte unter:</p>
-    <p class="note">Support-Seite: <a href="./support.html">Loop Habits Support</a><br>
-    E-Mail: <span class="contact-email">vegaodm@outlook.com</span></p>
-  </section>
-    <footer>
-    <p>Loop Habits · Datenschutzorientiertes Gewohnheits-Tracking · © 2026</p>
-  </footer>
-  </div>
-  <div class="lang-page" data-lang="fr">
-    <h1>Politique de confidentialité</h1>
-    <p class="updated">Dernière mise à jour : 26 novembre 2026</p>
-    <section>
-    <h2>1. Vue d'ensemble</h2>
-    <p>La présente Politique de confidentialité explique comment Loop Habits (« nous », « notre », « l'application ») collecte, utilise et protège les informations lorsque vous utilisez l'application. Loop Habits est une application de suivi des habitudes qui vous aide à construire et à maintenir des routines quotidiennes en enregistrant vos activités, en définissant des rappels et en consultant des statistiques.</p>
-    <p><strong>En bref : Loop Habits est une application entièrement hors ligne, respectueuse de la vie privée. Nous ne collectons, ne stockons et ne partageons aucune de vos données personnelles. Toutes vos données d'habitudes restent sur votre appareil.</strong></p>
-  </section>
-    <section>
-    <h2>2. Informations que nous collectons</h2>
-    <p>Loop Habits ne collecte <strong>aucune donnée personnelle</strong>. Plus précisément :</p>
-    <ul>
-      <li><strong>Aucun système de compte</strong> — nous ne vous demandons pas de vous inscrire, de vous connecter ni de fournir une adresse e-mail.</li>
-      <li><strong>Aucun suivi ni analytique</strong> — nous n'utilisons ni SDK d'analyse, ni pixels de suivi, ni identifiants publicitaires.</li>
-      <li><strong>Aucun signalement de plantages</strong> — nous ne collectons ni journaux de plantage ni télémétrie de diagnostic.</li>
-      <li><strong>Aucun service tiers</strong> — l'application ne communique avec aucun serveur backend et ne dépend d'aucun réseau.</li>
-    </ul>
-  </section>
-    <section>
-    <h2>3. Vos données d'habitudes</h2>
-    <h4>3.1 Stockage local</h4>
-    <p>Toutes les données que vous créez — habitudes, pointages, notes, durées et rappels — sont stockées <strong>exclusivement sur votre appareil</strong> dans une base de données SQLite locale à l'intérieur du bac à sable de l'application (<code>Application Support/HabitsLog</code>). Rien n'est transmis à notre société ni à aucun serveur distant. Les préférences de l'application, telles que la langue choisie, la taille du texte et la disposition de l'écran d'accueil, sont également stockées localement sur votre appareil. La base de données bénéficie de la protection des fichiers d'iOS : appareil verrouillé, une copie que l'app n'a pas déjà ouverte est illisible.</p>
-    <h4>3.2 Import et export</h4>
-    <p>Loop Habits propose une sauvegarde et une restauration manuelles à l'aide de fichiers <code>.sqlite</code>. L'export écrit une copie de votre base de données dans un fichier de votre choix ; l'import vous permet de remplacer vos données locales par une sauvegarde. Ces opérations sont effectuées par vos soins via le sélecteur de documents d'iOS, et tout fichier que vous partagez reste sous votre contrôle. Nous ne pouvons pas accéder à vos fichiers de sauvegarde ni les récupérer. En dehors de cela, l’app conserve automatiquement une copie de la base de données dans son propre espace de stockage sur votre appareil — les trois copies hebdomadaires les plus récentes — afin qu’un export oublié ne soit pas un journal perdu. Ces copies ne quittent jamais votre appareil et nous ne pouvons pas y accéder.</p>
-    <h4>3.3 Suppression</h4>
-    <p>Vous pouvez supprimer des entrées individuelles, des habitudes ou l'ensemble de l'application de votre appareil à tout moment. Lorsque vous supprimez une habitude, celle-ci est déplacée vers une section temporaire <strong>Supprimé</strong> dans l'application, où vous pouvez la restaurer ou la supprimer définitivement. Les habitudes ne sont effacées de votre appareil que lorsque vous effectuez une suppression définitive, lorsque vous supprimez l'application ou lorsque vous écrasez vos données en important une sauvegarde. Étant donné que nous ne conservons aucune copie de vos données, la suppression est immédiate et irréversible.</p>
-    <h4>3.4 Widgets pour l'écran d'accueil et l'écran verrouillé</h4>
-    <p>Si vous ajoutez un widget Loop Habits, l'application écrit un petit résumé de vos données (noms des groupes et des projets, nombre de tâches et chiffres d'achèvement du jour) dans un conteneur privé de votre appareil, partagé uniquement entre l'application et sa propre extension de widget (un « App Group »). Ce résumé ne quitte jamais votre appareil, ne nous est jamais envoyé ni à des tiers, et ne contient aucun identifiant personnel. Il est actualisé lorsque vos données changent et supprimé lorsque vous désinstallez l'application.</p>
-  </section>
-    <section>
-    <h2>4. Notifications et autorisations de l'appareil</h2>
-    <ul>
-      <li><strong>Notifications</strong> — avec votre autorisation, Loop Habits planifie des rappels locaux pour vous aider à acquérir des habitudes. Les notifications sont générées sur votre appareil et ne sont jamais envoyées à un serveur. Vous pouvez les gérer ou les désactiver à tout moment dans l'application ou dans les Réglages d'iOS.</li>
-      <li><strong>Fichiers</strong> — lorsque vous importez ou exportez une sauvegarde, iOS présente un sélecteur de documents afin que vous puissiez choisir le fichier. Nous n'explorons pas ni n'accédons aux autres fichiers de votre appareil.</li>
-    </ul>
-  </section>
-    <section>
-    <h2>5. Achats</h2>
-    <p>Loop Habits propose un achat unique facultatif (« Loop Habits Member », 4,99 $US) qui débloque un nombre illimité d'habitudes actives ainsi que l'import de sauvegardes contenant plus de 8 habitudes actives. Toutes les langues de l'app sont gratuites pour tous, membres ou non. Il s'agit d'un achat unique non consommable : il ne se renouvelle pas, il n'y a aucun abonnement à annuler et il n'expire pas. Les achats intégrés à l'application sont traités entièrement par <strong>Apple</strong> via l'App Store, sous réserve des politiques de confidentialité et de paiement d'Apple. Loop Habits ne reçoit ni ne stocke vos données de carte de paiement, vos informations de facturation ni aucune donnée de transaction d'achat, et la langue que vous choisissez reste sur votre appareil.</p>
-    <ul>
-      <li>Le paiement est débité une seule fois de votre compte App Store, à la confirmation de l'achat.</li>
-      <li>L'achat ne se renouvelle pas et il n'y a aucun abonnement à annuler.</li>
-      <li>L'achat est lié à votre compte Apple. Sur un nouvel appareil, connectez-vous avec le même compte et utilisez Restaurer les achats.</li>
-      <li>Si l'achat est remboursé ou révoqué, la limite gratuite de 8 habitudes actives s'applique de nouveau. L'écran Membre Loop Habits l'explique et peut restaurer l'achat en une seule étape. Votre choix de langue n'est jamais réinitialisé.</li>
-      <li>Conditions d'utilisation (EULA) : <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></li>
-    </ul>
-  </section>
-    <section>
-    <h2>6. Confidentialité des mineurs</h2>
-    <p>Loop Habits convient à un public général. L'application ne collectant aucune information personnelle, aucune disposition particulière n'est requise pour les mineurs au titre des réglementations applicables en matière de protection des données.</p>
-  </section>
-    <section>
-    <h2>7. Sécurité</h2>
-    <p>Vos données sont protégées par le bac à sable intégré d'iOS et la sécurité de l'appareil (par exemple, code secret, Face ID, Touch ID). Toutes les données restant sur l'appareil, il n'y a aucune donnée en transit ou au repos sur des serveurs externes à sécuriser.</p>
-  </section>
-    <section>
-    <h2>8. Modifications de la présente politique</h2>
-    <p>Nous pouvons mettre à jour la présente Politique de confidentialité de temps à autre. Le cas échéant, nous réviserons la date de « Dernière mise à jour » en haut de cette page. Les changements substantiels seront reflétés dans l'application.</p>
-  </section>
-    <section>
-    <h2>9. Nous contacter</h2>
-    <p>Si vous avez des questions concernant la présente Politique de confidentialité ou vos données, veuillez nous contacter à l'adresse suivante :</p>
-    <p class="note">Page de support : <a href="./support.html">Loop Habits Support</a><br>
-    E-mail : <span class="contact-email">vegaodm@outlook.com</span></p>
-  </section>
-    <footer>
-    <p>Loop Habits · Suivi des habitudes respectueux de la vie privée · © 2026</p>
-  </footer>
-  </div>
+<h3>1. Who controls the data</h3>
+<p>The person or company using Tripna Log controls the data entered into the app. Tripna Log does not operate an account server and does not collect data centrally.</p>
 
-</div>
+<h3>2. Data stored on your device</h3>
+<ul>
+<li>Driver accounts, names and local PIN hashes.</li>
+<li>Vehicle details, plates, odometer readings, insurance and maintenance records.</li>
+<li>Trips, GPS points, speed and time, recording mode and trip classification.</li>
+<li>Fuel, toll, parking, maintenance, insurance, telecom and other expenses.</li>
+<li>Receipt photos or PDFs that you attach to an expense.</li>
+<li>Export packages and report files that you create.</li>
+<li>A device identifier stored locally to tag records and import provenance.</li>
+</ul>
+
+<h3>3. Local storage and encryption</h3>
+<p>The local SQLite database is encrypted with SQLCipher. The encryption key is derived from the administrator master password and protected by the operating system Keychain. Receipt attachments are encrypted individually with AES-GCM. Exported packages are encrypted and include a checksum in the manifest.</p>
+
+<h3>4. Location and motion data</h3>
+<p>Precise GPS is requested only after you start a trip, or after automatic trip detection has identified a likely vehicle trip. Automatic detection uses low-power significant location changes and motion activity, followed by a short high-accuracy probe when needed. You can keep automatic detection off; manual recording is always available.</p>
+<p>Location and motion data are used to calculate distance, routes, speed curves and trip history. They are not sent to Tripna servers because there are none.</p>
+
+<h3>5. Maps</h3>
+<p>Tripna Log displays saved routes and trip locations with Apple Maps through Apple MapKit. Map display may use Apple map data and requires a system network connection for map tiles. Tripna Log does not send your trip, fuel or expense records to a Tripna server.</p>
+
+<h3>6. Camera, photos and files</h3>
+<p>Camera or photo library access is used only when you attach a receipt to an expense. File access is used when you import or export encrypted packages and reports.</p>
+
+<h3>7. Sharing and export</h3>
+<p>Data leaves the device only when you explicitly create an encrypted package or report and share it, for example by AirDrop, Files or another sharing method. A driver package contains only that driver’s personal trips, GPS, expenses and receipts. A full fleet package created by an administrator contains all data on that device. Vehicles, insurance and maintenance records are treated as company asset information and are included in both package types.</p>
+
+<h3>8. Third parties</h3>
+<p>Tripna Log does not include advertising SDKs, analytics SDKs, crash reporting services or cloud sync. Apple MapKit is used only for displaying maps. Purchases, if applicable, are handled by Apple through the App Store. App Store display name: Tripna — Fleet Log &amp; Fuel Tracker.</p>
+
+<h3>9. Retention and deletion</h3>
+<p>Data remains on your device until you delete individual records, discard an imported package, or reset local data. Deleting a trip removes its GPS points; financial expense records remain available for accounting unless deleted separately. Resetting local data removes the database, attachments, exports and administrator credentials.</p>
+
+<h3>10. Your rights</h3>
+<p>You can access, export, correct and delete local data directly in the app. For company-managed devices, the company or device owner is responsible for handling audit, tax and employee data requests.</p>
+
+<h3>11. Children</h3>
+<p>Tripna Log is a business tool and is not directed to children.</p>
+
+<h3>12. Changes</h3>
+<p>Changes to this policy will be published on this page with an updated effective date.</p>
+
+<h3>13. Contact</h3>
+<p>Questions about privacy or data handling: <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a></p>
+</section>
+
+<section class="lang card" data-lang="de">
+<h2>Datenschutzerklärung</h2>
+<p class="meta">Gültig ab: 6. Dezember 2026</p>
+<p>Tripna Log ist eine lokal-first App zur Erfassung von Fahrten, Kosten und Fahrzeugdaten für iOS und macOS. Diese Erklärung beschreibt, welche Daten die App speichert, wie sie geschützt werden und wann Daten das Gerät verlassen.</p>
+<h3>1. Verantwortliche Stelle</h3>
+<p>Die Person oder das Unternehmen, das Tripna Log verwendet, bestimmt die in der App erfassten Daten. Tripna Log betreibt keinen Kontoserver und erhebt keine Daten zentral.</p>
+<h3>2. Auf dem Gerät gespeicherte Daten</h3>
+<ul><li>Fahrerkonten, Namen und lokale PIN-Hashes.</li><li>Fahrzeugdaten, Kennzeichen, Kilometerstände, Versicherungs- und Wartungsdaten.</li><li>Fahrten, GPS-Punkte, Geschwindigkeit, Zeit, Aufzeichnungsart und Zweck.</li><li>Kosten für Kraftstoff, Maut, Parken, Wartung, Versicherung, Telefonie und Sonstiges.</li><li>Belege als Foto oder PDF.</li><li>Von dir erstellte Exportpakete und Berichte.</li><li>Eine lokale Gerätekennung für Herkunft und Duplikatprüfung.</li></ul>
+<h3>3. Lokale Speicherung und Verschlüsselung</h3>
+<p>Die lokale SQLite-Datenbank wird mit SQLCipher verschlüsselt. Der Schlüssel wird aus dem Administrator-Masterpasswort abgeleitet und im Keychain geschützt. Belege werden einzeln mit AES-GCM verschlüsselt. Exportpakete sind verschlüsselt und enthalten eine Prüfsumme im Manifest.</p>
+<h3>4. Standort- und Bewegungsdaten</h3>
+<p>Präzises GPS wird erst angefordert, wenn du eine Fahrt startest oder die automatische Erkennung eine wahrscheinliche Fahrt feststellt. Die automatische Erkennung nutzt energiesparende Standortänderungen und Bewegungsaktivität, gefolgt von einer kurzen hochpräzisen Messung. Du kann die automatische Erkennung deaktivieren; manuelle Aufzeichnung ist immer verfügbar.</p>
+<p>Standort- und Bewegungsdaten dienen nur der Berechnung von Strecke, Route, Geschwindigkeit und Fahrthistorie. Es gibt keine Tripna-Server, an die diese Daten gesendet werden.</p>
+<h3>5. Karten</h3>
+<p>Tripna Log zeigt gespeicherte Routen und Fahrtpositionen mit Apple Maps über Apple MapKit an. Für die Kartendarstellung können Apple Kartendaten und eine Systemverbindung für Kartenkacheln verwendet werden. Tripna Log sendet keine Fahrten-, Kraftstoff- oder Kostendaten an einen Tripna-Server.</p>
+<h3>6. Kamera, Fotos und Dateien</h3>
+<p>Kamera- oder Fotobibliothekszugriff wird nur beim Hinzufügen eines Belegs verwendet. Dateizugriff dient dem Import und Export verschlüsselter Pakete und Berichte.</p>
+<h3>7. Teilen und Export</h3>
+<p>Daten verlassen das Gerät nur, wenn du aktiv ein verschlüsseltes Paket oder einen Bericht erstellst und teilst, zum Beispiel per AirDrop oder Dateien. Ein Fahrerpaket enthält nur die persönlichen Fahrten, GPS-Daten, Kosten und Belege dieses Fahrers. Ein Administrationspaket enthält alle Daten auf diesem Gerät. Fahrzeuge, Versicherungen und Wartungen gelten als Unternehmensdaten und sind in beiden Paketarten enthalten.</p>
+<h3>8. Dritte</h3>
+<p>Tripna Log enthält keine Werbe-, Analyse-, Crash-Reporting- oder Cloud-Sync-Dienste. Apple MapKit wird nur zur Kartendarstellung verwendet. Käufe werden, sofern vorhanden, über den App Store von Apple abgewickelt.</p>
+<h3>9. Aufbewahrung und Löschung</h3>
+<p>Daten bleiben auf deinem Gerät, bis du einzelne Einträge löschst, ein importiertes Paket verwirfst oder lokale Daten zurücksetzt. Das Löschen einer Fahrt entfernt deren GPS-Punkte; Kostenbelege bleiben für die Buchhaltung erhalten, sofern sie nicht separat gelöscht werden.</p>
+<h3>10. Deine Rechte</h3>
+<p>Du kannst lokale Daten in der App einsehen, exportieren, korrigieren und löschen. Bei firmenverwalteten Geräten ist das Unternehmen für Auskunft, Steuer- und Mitarbeiteranfragen verantwortlich.</p>
+<h3>11. Kinder</h3>
+<p>Tripna Log ist ein Business-Werkzeug und richtet sich nicht an Kinder.</p>
+<h3>12. Änderungen</h3>
+<p>Änderungen werden auf dieser Seite mit aktualisiertem Datum veröffentlicht.</p>
+<h3>13. Kontakt</h3>
+<p>Datenschutzfragen: <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a></p>
+</section>
+
+<section class="lang card" data-lang="fr">
+<h2>Politique de confidentialité</h2>
+<p class="meta">Date d’effet : 6 décembre 2026</p>
+<p>Tripna Log est une application iOS et macOS locale pour enregistrer les trajets, les dépenses et les données des véhicules. Cette politique explique quelles données sont stockées, comment elles sont protégées et quand elles quittent l’appareil.</p>
+<h3>1. Responsable des données</h3>
+<p>La personne ou l’entreprise qui utilise Tripna Log contrôle les données saisies. Tripna Log n’exploite aucun serveur de compte et ne collecte pas les données centralement.</p>
+<h3>2. Données stockées sur l’appareil</h3>
+<ul><li>Comptes chauffeurs, noms et hashes PIN locaux.</li><li>Informations véhicule, plaques, kilométrages, assurances et entretiens.</li><li>Trajets, points GPS, vitesse, heure, mode d’enregistrement et finalité.</li><li>Dépenses de carburant, péage, stationnement, entretien, assurance, télécommunication et autres.</li><li>Photos ou PDF de justificatifs.</li><li>Paquets d’export et rapports créés.</li><li>Un identifiant d’appareil local pour la provenance et la déduplication.</li></ul>
+<h3>3. Stockage local et chiffrement</h3>
+<p>La base SQLite locale est chiffrée avec SQLCipher. La clé est dérivée du mot de passe administrateur et protégée par le trousseau système. Les justificatifs sont chiffrés individuellement avec AES-GCM. Les paquets d’export sont chiffrés et contiennent une somme de contrôle dans le manifeste.</p>
+<h3>4. Données de localisation et de mouvement</h3>
+<p>Le GPS précis est demandé uniquement après le démarrage d’un trajet ou lorsqu’une détection automatique identifie un probable trajet en véhicule. La détection automatique utilise des changements de position à faible consommation et l’activité de mouvement, puis une courte sonde de haute précision si nécessaire. Vous pouvez désactiver la détection automatique ; l’enregistrement manuel reste disponible.</p>
+<p>Ces données servent uniquement au calcul de la distance, de l’itinéraire, de la vitesse et de l’historique. Aucun serveur Tripna ne les reçoit.</p>
+<h3>5. Cartes</h3>
+<p>Tripna Log affiche les itinéraires et les positions enregistrés avec Apple Maps via Apple MapKit. L’affichage des cartes peut utiliser des données cartographiques Apple et nécessiter une connexion système pour les tuiles de carte. Tripna Log n’envoie pas vos trajets, carburants ou dépenses à un serveur Tripna.</p>
+<h3>6. Appareil photo, photos et fichiers</h3>
+<p>L’accès à l’appareil photo ou à la bibliothèque sert uniquement à ajouter un justificatif. L’accès aux fichiers sert à importer ou exporter des paquets chiffrés et des rapports.</p>
+<h3>7. Partage et export</h3>
+<p>Les données quittent l’appareil uniquement lorsque vous créez et partagez explicitement un paquet chiffré ou un rapport, par exemple via AirDrop ou Fichiers. Un paquet chauffeur contient uniquement les trajets, données GPS, dépenses et justificatifs personnels de ce chauffeur. Un paquet complet créé par un administrateur contient toutes les données de cet appareil. Les véhicules, assurances et entretiens sont des données d’actif d’entreprise et figurent dans les deux types de paquets.</p>
+<h3>8. Tiers</h3>
+<p>Tripna Log ne contient aucun SDK publicitaire, analytique, de rapport de crash ni de synchronisation cloud. Apple MapKit est utilisé uniquement pour afficher les cartes. Les achats, le cas échéant, sont gérés par Apple via l’App Store.</p>
+<h3>9. Conservation et suppression</h3>
+<p>Les données restent sur l’appareil jusqu’à la suppression d’un enregistrement, le retrait d’un paquet importé ou la réinitialisation des données locales. Supprimer un trajet supprime ses points GPS ; les dépenses restent disponibles pour la comptabilité sauf suppression séparée.</p>
+<h3>10. Vos droits</h3>
+<p>Vous pouvez consulter, exporter, corriger et supprimer les données locales dans l’application. Pour les appareils gérés par une entreprise, celle-ci est responsable des demandes d’audit, fiscales et sociales.</p>
+<h3>11. Enfants</h3>
+<p>Tripna Log est un outil professionnel et ne s’adresse pas aux enfants.</p>
+<h3>12. Modifications</h3>
+<p>Les modifications seront publiées sur cette page avec une date mise à jour.</p>
+<h3>13. Contact</h3>
+<p>Questions confidentialité : <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a></p>
+</section>
+
+</main>
+<div class="footer">Tripna Log · <a href="https://vegaodm.github.io/tripnalog/support.html">Support</a></div>
 <script>
-  (function () {
-    var root = document.documentElement;
-    root.classList.add('js');
-    var buttons = Array.prototype.slice.call(document.querySelectorAll('.lang-switch button'));
-    var pages = Array.prototype.slice.call(document.querySelectorAll('.lang-page'));
-    var codes = buttons.map(function (b) { return b.getAttribute('data-lang'); });
-    var saved = null;
-    try { saved = localStorage.getItem('habitslog-lang'); } catch (e) {}
-    var nav = (navigator.language || 'en').toLowerCase();
-    var detected = 'en';
-    if (nav.indexOf('es') === 0) detected = 'es';
-    else if (nav.indexOf('ja') === 0) detected = 'ja';
-    else if (nav.indexOf('zh') === 0) detected = 'zh-Hans';
-    else if (nav.indexOf('ko') === 0) detected = 'ko';
-    else if (nav.indexOf('de') === 0) detected = 'de';
-    else if (nav.indexOf('fr') === 0) detected = 'fr';
-    function show(lang) {
-      pages.forEach(function (p) { p.classList.toggle('is-active', p.getAttribute('data-lang') === lang); });
-      buttons.forEach(function (b) {
-        var active = b.getAttribute('data-lang') === lang;
-        b.classList.toggle('active', active);
-        b.setAttribute('aria-pressed', active ? 'true' : 'false');
-      });
-      root.lang = lang;
-      try { localStorage.setItem('habitslog-lang', lang); } catch (e) {}
-    }
-    show(codes.indexOf(saved) >= 0 ? saved : detected);
-    buttons.forEach(function (b) {
-      b.addEventListener('click', function () { show(b.getAttribute('data-lang')); });
-    });
-  })();
+const buttons=document.querySelectorAll('nav button');
+const sections=document.querySelectorAll('.lang');
+buttons.forEach(b=>b.addEventListener('click',()=>{
+ const lang=b.dataset.lang;
+ buttons.forEach(x=>x.classList.toggle('active',x===b));
+ sections.forEach(s=>s.classList.toggle('active',s.dataset.lang===lang));
+ document.documentElement.lang=lang;
+}));
 </script>
 </body>
 </html>

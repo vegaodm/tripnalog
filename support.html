@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tripna Log — Support</title>
+<style>
+:root{--accent:#2f5bff;--ink:#111827;--muted:#6b7280;--bg:#f7f8fb;--card:#fff;--line:#e5e7eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+header{background:linear-gradient(135deg,#1f2937,#111827);color:#fff;padding:36px 20px}
+header .inner,main{max-width:900px;margin:auto}header h1{margin:0 0 6px;font-size:30px}header p{margin:0;color:#d1d5db}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}nav button{border:1px solid var(--line);background:#fff;color:var(--ink);padding:8px 14px;border-radius:999px;cursor:pointer;font-weight:600}nav button.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin:16px auto;max-width:900px;box-shadow:0 4px 18px rgba(17,24,39,.04)}
+h2{margin-top:0;font-size:21px}h3{margin:22px 0 6px;font-size:17px}p,li{color:#374151}ul,ol{padding-left:20px}a{color:var(--accent)}
+code{background:#f3f4f6;padding:2px 5px;border-radius:5px}.contact{background:#eef2ff;border:1px solid #c7d2fe;padding:12px 16px;border-radius:12px}
+.lang{display:none}.lang.active{display:block}.footer{max-width:900px;margin:24px auto;padding:0 20px 40px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="inner"><h1>Tripna Log Support</h1><p>Privacy-first fleet trip and expense logging for iOS and macOS</p></div></header>
+<main>
+<nav aria-label="Language">
+<button class="active" data-lang="en">English</button>
+<button data-lang="de">Deutsch</button>
+<button data-lang="fr">Français</button>
+</nav>
+
+<section class="lang active card" data-lang="en">
+<h2>Support</h2>
+<p>Tripna Log stores all trip, GPS, fuel and expense data locally on your device. This page explains the most common tasks and checks.</p>
+<div class="contact">Email: <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a></div>
+
+<h3>Getting started</h3>
+<ol>
+<li>Open the app and set an administrator master password.</li>
+<li>Create driver accounts with a 4–6 digit PIN.</li>
+<li>Add vehicles in Settings.</li>
+<li>A driver signs in, selects a vehicle, records trips and expenses, then exports a driver package.</li>
+<li>An administrator imports the package on iOS or macOS and reviews trips, routes and costs.</li>
+</ol>
+
+<h3>Recording a trip</h3>
+<p>Manual recording: tap <strong>Start trip</strong>, drive, then hold <strong>Hold 2s to Stop</strong>. Precise GPS is active only while a trip is being recorded. Automatic trip detection is off by default; when enabled, it first uses low-power location and motion signals, then starts precise GPS only for a likely vehicle trip. You can restrict automatic detection to work hours in the Record page.</p>
+
+<h3>Expenses and receipts</h3>
+<p>Add fuel, toll, parking, maintenance, insurance, telecom and other expenses. Receipts can be attached by camera or photo library and are encrypted locally.</p>
+
+<h3>Export and import</h3>
+<p>Administrators create a <strong>Full fleet</strong> package. Drivers create a <strong>Driver package</strong> containing only their own trips, GPS, expenses and receipts; vehicles, insurance and maintenance are included as company asset data. Export creates an encrypted <code>.tripnapkg</code> file and a QR manifest. Share the file by AirDrop, Files or another sharing method. Import the file on the target device. The import summary shows added, duplicated skipped and conflicts.</p>
+
+<h3>Duplicates and repeated imports</h3>
+<p>Tripna Log uses stable record IDs. Re-importing the same package does not overwrite local data. The app reports how many records were added, how many duplicates were skipped and whether any conflicts occurred. Imported packages can be discarded from the Imported packages list.</p>
+
+<h3>Backup and restore</h3>
+<p>Export a full encrypted package regularly. After a device reset, set a new administrator password, choose <strong>Restore from encrypted backup</strong>, and select the package. The app restores trips, expenses, drivers, vehicles, insurance and maintenance.</p>
+
+<h3>Privacy and permissions</h3>
+<p>No cloud account, no server sync, no analytics and no advertising SDK. Location permission is used for trip recording. Camera/Photos is used for expense receipts. Files access is used for package import/export. Maps are displayed with Apple Maps through Apple MapKit; map tiles may require a network connection. Data is stored in an encrypted SQLite database; the key is protected by the system Keychain.</p>
+
+<h3>Troubleshooting</h3>
+<ul>
+<li><strong>Trip list empty:</strong> confirm the correct driver is signed in; check selected date and driver filter.</li>
+<li><strong>GPS icon active:</strong> stop the current trip; disable automatic trip detection if not needed.</li>
+<li><strong>Import says duplicates skipped:</strong> those records already exist; this is expected and safe.</li>
+<li><strong>Driver cannot log in:</strong> ask an administrator to reset the PIN on the device that manages accounts.</li>
+<li><strong>Forgot administrator password:</strong> it cannot be recovered remotely; restore from a backup package after resetting local data.</li>
+</ul>
+<p>When contacting support, include app version, iOS/macOS version, a short description and screenshots. Do not send passwords, PINs or unencrypted private data.</p>
+
+<h3>Links</h3>
+<p><a href="https://vegaodm.github.io/tripnalog/index.html">Privacy Policy</a></p>
+</section>
+
+<section class="lang card" data-lang="de">
+<h2>Support</h2>
+<p>Tripna Log speichert alle Fahrten-, GPS-, Kraftstoff- und Kostendaten lokal auf deinem Gerät. Diese Seite erklärt die häufigsten Aufgaben und Prüfungen.</p>
+<div class="contact">E-Mail: <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a></div>
+<h3>Erste Schritte</h3>
+<ol><li>App öffnen und Administrator-Masterpasswort festlegen.</li><li>Fahrerkonten mit 4–6-stelliger PIN erstellen.</li><li>Fahrzeuge in den Einstellungen hinzufügen.</li><li>Fahrer meldet sich an, wählt ein Fahrzeug, erfasst Fahrten und Kosten und exportiert ein Fahrerpaket.</li><li>Administrator importiert das Paket auf iOS oder macOS und prüft Fahrten, Routen und Kosten.</li></ol>
+<h3>Fahrt aufzeichnen</h3>
+<p>Manuell: <strong>Start trip</strong> tippen, fahren, dann <strong>Hold 2s to Stop</strong> gedrückt halten. Präzises GPS ist nur während einer aktiven Fahrt aktiv. Die automatische Fahrtenerkennung ist standardmäßig aus. Wenn aktiviert, nutzt sie zuerst energiesparende Standort- und Bewegungssignale und startet präzises GPS nur für eine wahrscheinliche Fahrt. Die Erkennung kann auf Arbeitszeiten beschränkt werden.</p>
+<h3>Kosten und Belege</h3>
+<p>Kraftstoff, Maut, Parken, Wartung, Versicherung, Telefonie und Sonstiges erfassen. Belege können per Kamera oder Fotobibliothek hinzugefügt und lokal verschlüsselt werden.</p>
+<h3>Export und Import</h3>
+<p>Administratoren erstellen ein <strong>Full fleet</strong>-Paket. Fahrer erstellen ein <strong>Driver package</strong> nur mit eigenen Fahrten, GPS, Kosten und Belegen; Fahrzeuge, Versicherung und Wartung sind Unternehmensdaten und ebenfalls enthalten. Der Export erzeugt eine verschlüsselte <code>.tripnapkg</code>-Datei und einen QR-Manifest. Datei per AirDrop, Dateien oder anderer Freigabe übertragen und auf dem Zielgerät importieren. Die Importmeldung zeigt hinzugefügt, duplikate übersprungen und Konflikte.</p>
+<h3>Duplikate und wiederholter Import</h3>
+<p>Tripna Log verwendet stabile Datensatz-IDs. Ein erneuter Import desselben Pakets überschreibt keine lokalen Daten. Die App meldet die Anzahl hinzugefügter, übersprungener und konfliktierender Datensätze. Importierte Pakete können in der Liste verworfen werden.</p>
+<h3>Sicherung und Wiederherstellung</h3>
+<p>Regelmäßig ein vollständiges verschlüsseltes Paket exportieren. Nach einem Geräte-Reset neues Administratorpasswort festlegen, <strong>Restore from encrypted backup</strong> wählen und das Paket auswählen.</p>
+<h3>Datenschutz und Berechtigungen</h3>
+<p>Kein Cloud-Konto, keine Server-Synchronisierung, keine Analyse- oder Werbe-SDKs. Standort wird für Fahrten genutzt. Kamera/Fotos für Belege. Dateien für Import/Export. Karten werden mit Apple Maps über Apple MapKit angezeigt; Kartenkacheln benötigen möglicherweise eine Netzwerkverbindung. Daten liegen in einer verschlüsselten SQLite-Datenbank; der Schlüssel ist im Keychain geschützt.</p>
+<h3>Problemlösung</h3>
+<ul><li><strong>Leere Fahrtliste:</strong> richtigen Fahrer und Filter prüfen.</li><li><strong>GPS-Symbol aktiv:</strong> aktive Fahrt beenden und automatische Erkennung deaktivieren.</li><li><strong>Duplikate übersprungen:</strong> Datensätze existieren bereits; das ist erwartungsgemäß.</li><li><strong>Fahrer-PIN vergessen:</strong> Administrator soll PIN auf dem Gerät zurücksetzen.</li><li><strong>Administratorpasswort vergessen:</strong> keine Fernwiederherstellung; nach Reset aus Backup wiederherstellen.</li></ul>
+<p>Bei Supportanfragen App-Version, iOS/macOS-Version, kurze Beschreibung und Screenshots senden. Keine Passwörter, PINs oder unverschlüsselten privaten Daten senden.</p>
+<h3>Links</h3><p><a href="https://vegaodm.github.io/tripnalog/index.html">Datenschutzerklärung</a></p>
+</section>
+
+<section class="lang card" data-lang="fr">
+<h2>Assistance</h2>
+<p>Tripna Log stocke toutes les données de trajets, GPS, carburant et dépenses localement sur votre appareil. Cette page explique les tâches et vérifications les plus courantes.</p>
+<div class="contact">E-mail : <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a></div>
+<h3>Premiers pas</h3>
+<ol><li>Ouvrir l’app et définir le mot de passe administrateur.</li><li>Créer les comptes chauffeurs avec un PIN à 4–6 chiffres.</li><li>Ajouter les véhicules dans Réglages.</li><li>Le chauffeur se connecte, choisit un véhicule, enregistre trajets et dépenses, puis exporte un paquet chauffeur.</li><li>L’administrateur importe le paquet sur iOS ou macOS et consulte trajets, itinéraires et coûts.</li></ol>
+<h3>Enregistrer un trajet</h3>
+<p>Manuel : toucher <strong>Start trip</strong>, conduire, puis maintenir <strong>Hold 2s to Stop</strong>. Le GPS précis est actif uniquement pendant l’enregistrement. La détection automatique est désactivée par défaut ; une fois activée, elle utilise d’abord des signaux de localisation et de mouvement à faible consommation, puis lance le GPS précis uniquement pour un trajet probable. Vous pouvez limiter la détection aux heures de travail.</p>
+<h3>Dépenses et justificatifs</h3>
+<p>Carburant, péage, stationnement, entretien, assurance, télécommunication et autres. Les justificatifs peuvent être ajoutés par appareil photo ou bibliothèque et sont chiffrés localement.</p>
+<h3>Export et import</h3>
+<p>Les administrateurs créent un paquet <strong>Full fleet</strong>. Les chauffeurs créent un <strong>Driver package</strong> contenant uniquement leurs trajets, GPS, dépenses et justificatifs ; les véhicules, assurances et entretiens sont des données d’actif d’entreprise et sont inclus. L’export crée un fichier chiffré <code>.tripnapkg</code> et un QR code de manifeste. Partagez le fichier via AirDrop, Fichiers ou un autre moyen, puis importez-le sur l’appareil cible. Le résumé indique les ajouts, doublons ignorés et conflits.</p>
+<h3>Doublons et imports répétés</h3>
+<p>Tripna Log utilise des identifiants stables. Réimporter le même paquet n’écrase pas les données locales. L’app indique combien d’enregistrements ont été ajoutés, ignorés comme doublons ou conflictuels. Les paquets importés peuvent être retirés depuis la liste.</p>
+<h3>Sauvegarde et restauration</h3>
+<p>Exportez régulièrement un paquet complet chiffré. Après une réinitialisation, définissez un nouveau mot de passe administrateur, choisissez <strong>Restore from encrypted backup</strong> et sélectionnez le paquet.</p>
+<h3>Confidentialité et autorisations</h3>
+<p>Aucun compte cloud, aucune synchronisation serveur, aucun SDK publicitaire ou analytique. La localisation sert aux trajets. Appareil photo/Photos sert aux justificatifs. Fichiers sert à l’import/export. Les cartes sont affichées avec Apple Maps via Apple MapKit ; les tuiles de carte peuvent nécessiter une connexion réseau. Les données sont dans une base SQLite chiffrée ; la clé est protégée par le trousseau système.</p>
+<h3>Dépannage</h3>
+<ul><li><strong>Liste de trajets vide :</strong> vérifier le chauffeur et les filtres.</li><li><strong>Icône GPS active :</strong> arrêter le trajet et désactiver la détection automatique.</li><li><strong>Doublons ignorés :</strong> les enregistrements existent déjà ; c’est normal.</li><li><strong>PIN chauffeur oublié :</strong> demander à l’administrateur de le réinitialiser sur l’appareil.</li><li><strong>Mot de passe admin oublié :</strong> aucune récupération à distance ; restaurer depuis une sauvegarde après réinitialisation.</li></ul>
+<p>Pour contacter le support, indiquez la version de l’app, la version iOS/macOS, une brève description et des captures d’écran. N’envoyez pas de mots de passe, PIN ou données privées non chiffrées.</p>
+<h3>Liens</h3><p><a href="https://vegaodm.github.io/tripnalog/index.html">Politique de confidentialité</a></p>
+</section>
+
+</main>
+<div class="footer">Tripna Log · <a href="https://vegaodm.github.io/tripnalog/index.html">Privacy Policy</a></div>
+<script>
+const buttons=document.querySelectorAll('nav button');
+const sections=document.querySelectorAll('.lang');
+buttons.forEach(b=>b.addEventListener('click',()=>{
+ const lang=b.dataset.lang;
+ buttons.forEach(x=>x.classList.toggle('active',x===b));
+ sections.forEach(s=>s.classList.toggle('active',s.dataset.lang===lang));
+ document.documentElement.lang=lang;
+}));
+</script>
+</body>
+</html>
